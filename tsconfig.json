@@ -1,0 +1,11 @@
+{
+  // Two faces, two programs: the Host half resolves Node packages and the
+  // client half resolves browser ones, and each framework package declares its
+  // own `Context.sessions`. One program would merge both declarations and
+  // report the conflict inside the harness instead of here.
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.host.json" },
+    { "path": "./tsconfig.client.json" }
+  ]
+}
